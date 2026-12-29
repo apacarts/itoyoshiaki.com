@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>伊藤慶亮｜指揮者 Yoshiaki Ito Official Website</title>
-<meta name="claude:search" content="指揮者 伊藤慶亮の公式サイト。プロフィール、公演スケジュール、写真ギャラリー、出演依頼の窓口を1ページにまとめた、黒い舞台を思わせる日本語と英語のサイト。">
-<meta name="description" content="指揮者・伊藤慶亮の公式サイト。プロフィール、公演情報、写真と映像。">
+<meta name="claude:search" content="指揮者 伊藤慶亮の公式サイト。指揮中の写真と言葉で始まり、プロフィール、歩み、公演、映像、写真、録音、出演依頼の窓口を1ページにまとめた、黒い舞台を思わせる日本語と英語のサイト。">
+<meta name="description" content="指揮者・伊藤慶亮の公式サイト。プロフィール、公演情報、映像、写真、録音。">
 <meta property="og:title" content="伊藤慶亮｜指揮者 Yoshiaki Ito Official Website">
 <meta property="og:image" content="https://itoyoshiaki.com/assets/img/profile.jpg">
 <link rel="alternate" hreflang="ja" href="https://itoyoshiaki.com/">
@@ -17,38 +17,42 @@
 <body>
 <a class="skip" href="#profile">本文へ移動</a>
 <header class="top">
-  <a class="mark" href="#">伊藤慶亮</a>
-  <nav aria-label="メイン">
-    <a href="#profile">プロフィール</a><a href="#schedule">公演</a><a href="#media">写真と映像</a><a href="#contact">お問い合わせ</a>
-    <a class="lang" href="en/index.html" lang="en">English</a>
-  </nav>
+  <a class="mark" href="#top">伊藤慶亮</a>
+  <nav class="desk" aria-label="メイン"><a href="#profile">プロフィール</a><a href="#schedule">公演</a><a href="#watch">映像</a><a href="#photos">写真</a><a href="#recordings">録音</a><a href="#contact">お問い合わせ</a></nav>
+  <a class="lang" href="en/index.html" lang="en">English</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span>メニュー</span></button>
 </header>
-<main>
-<section class="hero">
+<div class="menu" id="menu" hidden><nav aria-label="メニュー"><a href="#profile">プロフィール</a><a href="#schedule">公演</a><a href="#watch">映像</a><a href="#photos">写真</a><a href="#recordings">録音</a><a href="#contact">お問い合わせ</a><a class="m-lang" href="en/index.html" lang="en">English</a></nav></div>
+<div class="progress" aria-hidden="true"><b></b></div>
+
+<main id="top">
+<section class="opening">
+  <img src="assets/img/photo-7.jpg" alt="客席を背に両腕を広げて指揮する伊藤慶亮" width="1800" height="1200">
+  <p class="line" lang="en">By the way… <br class="sp">who was conducting today?</p>
+  <a class="cue" href="#answer"><span>スクロール</span></a>
+</section>
+
+<section class="hero" id="answer">
   <div class="hero-photo"><img src="assets/img/profile.jpg" alt="指揮棒を手にした伊藤慶亮" width="1200" height="1800"></div>
   <div class="hero-text">
     <p class="role">指揮者</p>
-    <h1><span class="jp">伊藤慶亮</span><span class="en" lang="en">Yoshiaki Ito</span></h1>
-    <p class="tag">シンフォニックウィンズ東京、東京ファンファーレオーケストラ 音楽監督</p>
+    <h1><span class="n1" lang="ja"><i>伊</i><i>藤</i><i>慶</i><i>亮</i></span><span class="n2" lang="en">Yoshiaki Ito</span></h1>
+    <a class="next-card" href="#schedule" hidden data-next="次の公演" data-latest="直近の公演"><span class="k"></span><span class="when"></span><strong></strong><span class="where"></span></a>
   </div>
 </section>
 
-<section class="epigraph">
-  <img src="assets/img/photo-7.jpg" alt="両腕を広げて指揮する伊藤慶亮" width="1800" height="1200">
-  <p class="line" lang="en">By the way… who was conducting today?</p>
+<section class="timeline" aria-labelledby="h-tl">
+  <h2 id="h-tl">歩み</h2>
+  <ol><li><b>2012</b><span>シンフォニックウィンズ東京 指揮者・音楽監督に就任</span></li><li><b>2014</b><span>東京ファンファーレオーケストラ 指揮者・音楽監督に就任</span></li><li><b>2022</b><span>The Orchestra of Tokyo 指揮者に就任</span></li><li><b>2023</b><span>第2回フレデリック・フェネル国際指揮者コンクール（イタリア）第2位</span></li><li><b>2026</b><span>東京ディズニーシー®25周年 “スパークリング・ジュビリー” イン・コンサート 全国ツアーを指揮</span></li></ol>
 </section>
 
-<section id="profile" class="sec two">
-  <h2>プロフィール</h2>
-  <div class="prose">
-    <p>秋山和慶の最後の弟子として深い薫陶を受け、そのダイナミックかつ緻密な音楽表現で聴衆を魅了している。</p>
-<p>2012年よりシンフォニックウィンズ東京、2014年より東京ファンファーレオーケストラの指揮者・音楽監督を務める。</p>
-<p>2023年にはイタリアで開催された第2回フレデリック・フェネル国際指揮者コンクールにて第2位を受賞し、国際的な舞台へと活躍の場を広げた。</p>
-<p>2026年には「東京ディズニーシー®25周年“スパークリング・ジュビリー”イン・コンサート」の指揮を務めるなど、クラシック、吹奏楽、エンターテインメントの垣根を越えて幅広く活動している。</p>
-<p>これまでに中部フィルハーモニー交響楽団、Osaka Shion Wind Orchestra、東京吹奏楽団、ブラスエクシード東京、米国海軍第7艦隊バンドなどに客演するほか、国内外の第一線のソリストと数多く共演。</p>
-<p>また教育者として、多くの市民・学生楽団の指導に携わり、音楽文化の発展と次世代の育成に尽力。</p>
-<p>洗足学園音楽大学を卒業後、慶應義塾大学大学院経営管理研究科（MBA）を修了。音楽と経営の両面に精通し、幅広い視野を持つ指揮者として活動している。</p>
-    <dl class="facts"><dt>2023</dt><dd>第2回フレデリック・フェネル国際指揮者コンクール（イタリア）第2位</dd><dt>2014–</dt><dd>東京ファンファーレオーケストラ 指揮者・音楽監督</dd><dt>2012–</dt><dd>シンフォニックウィンズ東京 指揮者・音楽監督</dd></dl>
+<section id="profile" class="sec bio">
+  <figure><img src="assets/img/photo-2.jpg" alt="燕尾服姿の伊藤慶亮" loading="lazy" width="1200" height="1800"></figure>
+  <div>
+    <h2>プロフィール</h2>
+    <p class="lead">秋山和慶の最後の弟子として深い薫陶を受け、そのダイナミックかつ緻密な音楽表現で聴衆を魅了している。</p>
+    <p>2012年よりシンフォニックウィンズ東京、2014年より東京ファンファーレオーケストラの指揮者・音楽監督を務める。</p>
+    <details><summary>全文を読む</summary><p>2023年にはイタリアで開催された第2回フレデリック・フェネル国際指揮者コンクールにて第2位を受賞し、国際的な舞台へと活躍の場を広げた。</p><p>2026年には「東京ディズニーシー®25周年“スパークリング・ジュビリー”イン・コンサート」の指揮を務めるなど、クラシック、吹奏楽、エンターテインメントの垣根を越えて幅広く活動している。</p><p>これまでに中部フィルハーモニー交響楽団、Osaka Shion Wind Orchestra、東京吹奏楽団、ブラスエクシード東京、米国海軍第7艦隊バンドなどに客演するほか、国内外の第一線のソリストと数多く共演。</p><p>また教育者として、多くの市民・学生楽団の指導に携わり、音楽文化の発展と次世代の育成に尽力。</p><p>洗足学園音楽大学を卒業後、慶應義塾大学大学院経営管理研究科（MBA）を修了。音楽と経営の両面に精通し、幅広い視野を持つ指揮者として活動している。</p></details>
   </div>
 </section>
 
@@ -57,22 +61,30 @@
   <div>
     <p class="next">2027年の公演は、決まり次第お知らせします。</p>
     <h3 class="year">2026年</h3>
-    <ol class="sched"><li><span class="d">12.27<small>（日）</small></span><div><strong>東京ファンファーレオーケストラ 第14回定期演奏会</strong><span>渋谷区文化総合センター大和田 さくらホール 14:00開演</span></div></li><li><span class="d">11.23<small>（月・祝）</small></span><div><strong>シンフォニックウィンズ東京 第14回定期演奏会 “レックス・リチャードソンCD発売記念コンサート”</strong><span>渋谷区文化総合センター大和田 さくらホール 14:00開演</span><span>ソリスト：レックス・リチャードソン</span></div></li><li><span class="d">9.13<small>（日）</small></span><div><strong>大阪市民管弦楽団 第102回定期演奏会</strong><span>14:00開演</span></div></li><li><span class="d">6-8<small></small></span><div><strong>東京ディズニーシー®25周年 “スパークリング・ジュビリー” イン・コンサート</strong><span>全国ツアー</span></div></li><li><span class="d">5.31<small>（日）</small></span><div><strong>VSOP渋谷吹奏楽団 第13回主催コンサート</strong><span>渋谷区文化総合センター大和田 さくらホール 14:00開演</span></div></li><li><span class="d">5.13<small>（水）</small></span><div><strong>シンフォニックウィンズ東京 第13回定期演奏会 “ザ・テューバ・マフィアズ”</strong><span>渋谷区文化総合センター大和田 さくらホール 19:00開演</span><span>ソリスト：ファビアン・ワルラン、セルジオ・カロリーノ、トマ・ルルー、次田心平</span></div></li><li><span class="d">2.15<small>（日）</small></span><div><strong>千葉吹奏楽団 第37回定期演奏会</strong><span>千葉市民会館 14:00開演</span></div></li></ol>
+    <ol class="sched"><li data-date="2026-12-27"><span class="d">12.27<small>（日）</small></span><div><strong>東京ファンファーレオーケストラ 第14回定期演奏会</strong><span>渋谷区文化総合センター大和田 さくらホール 14:00開演</span></div></li><li data-date="2026-11-23"><span class="d">11.23<small>（月・祝）</small></span><div><strong>シンフォニックウィンズ東京 第14回定期演奏会 “レックス・リチャードソンCD発売記念コンサート”</strong><span>渋谷区文化総合センター大和田 さくらホール 14:00開演</span><span>ソリスト：レックス・リチャードソン</span></div></li><li data-date="2026-09-13"><span class="d">9.13<small>（日）</small></span><div><strong>大阪市民管弦楽団 第102回定期演奏会</strong><span>14:00開演</span></div></li><li data-date="2026-08-31"><span class="d">6-8<small></small></span><div><strong>東京ディズニーシー®25周年 “スパークリング・ジュビリー” イン・コンサート</strong><span>全国ツアー</span></div></li><li data-date="2026-05-31"><span class="d">5.31<small>（日）</small></span><div><strong>VSOP渋谷吹奏楽団 第13回主催コンサート</strong><span>渋谷区文化総合センター大和田 さくらホール 14:00開演</span></div></li><li data-date="2026-05-13"><span class="d">5.13<small>（水）</small></span><div><strong>シンフォニックウィンズ東京 第13回定期演奏会 “ザ・テューバ・マフィアズ”</strong><span>渋谷区文化総合センター大和田 さくらホール 19:00開演</span><span>ソリスト：ファビアン・ワルラン、セルジオ・カロリーノ、トマ・ルルー、次田心平</span></div></li><li data-date="2026-02-15"><span class="d">2.15<small>（日）</small></span><div><strong>千葉吹奏楽団 第37回定期演奏会</strong><span>千葉市民会館 14:00開演</span></div></li></ol>
   </div>
 </section>
 
-<section id="media" class="sec">
-  <div class="media-head"><h2>写真と映像</h2>
+<section id="watch" class="sec">
+  <div class="head"><h2>映像</h2><a class="txt" href="https://www.youtube.com/@Yoshiaki_Ito">YouTube公式チャンネル</a></div>
+  <div class="videos"><figure><button type="button" class="yt" data-id="sM2ETE_WM40" aria-label="再生: ホルスト：組曲《惑星》より 火星・金星・水星・木星"><img src="https://i.ytimg.com/vi/sM2ETE_WM40/hqdefault.jpg" alt="" loading="lazy"><span class="pl"></span></button><figcaption><strong>ホルスト：組曲《惑星》より 火星・金星・水星・木星</strong><span>東京ファンファーレオーケストラ</span></figcaption></figure><figure><button type="button" class="yt" data-id="T6rf8aeBzek" aria-label="再生: ヴァン・デル・ロースト：いにしえの時から（ファンファーレオーケストラ版）"><img src="https://i.ytimg.com/vi/T6rf8aeBzek/hqdefault.jpg" alt="" loading="lazy"><span class="pl"></span></button><figcaption><strong>ヴァン・デル・ロースト：いにしえの時から（ファンファーレオーケストラ版）</strong><span>東京ファンファーレオーケストラ</span></figcaption></figure><figure><button type="button" class="yt" data-id="N_PcVxfW1XI" aria-label="再生: ディープ・パープル・メドレー（佐橋俊彦 編）"><img src="https://i.ytimg.com/vi/N_PcVxfW1XI/hqdefault.jpg" alt="" loading="lazy"><span class="pl"></span></button><figcaption><strong>ディープ・パープル・メドレー（佐橋俊彦 編）</strong><span>東京吹奏楽団</span></figcaption></figure></div>
+</section>
+
+<section id="photos" class="sec">
+  <div class="head"><h2>写真</h2>
     <div class="ctl"><button type="button" data-dir="-1" aria-label="前の写真">←</button><button type="button" data-dir="1" aria-label="次の写真">→</button></div></div>
-  <div class="gallery" tabindex="0" aria-label="写真と映像">
-    <figure><img src="assets/img/photo-6.jpg" alt="指揮する伊藤慶亮と客席" loading="lazy"></figure><figure><img src="assets/img/photo-2.jpg" alt="燕尾服姿のポートレート" loading="lazy"></figure><figure><img src="assets/img/photo-3.jpg" alt="指揮棒を持つポートレート" loading="lazy"></figure><figure><img src="assets/img/photo-8.jpg" alt="満席のホールとオーケストラ" loading="lazy"></figure><figure><img src="assets/img/photo-9.jpg" alt="リハーサルで指揮する伊藤慶亮" loading="lazy"></figure><figure><img src="assets/img/photo-1.jpg" alt="白い背景のポートレート" loading="lazy"></figure><figure><img src="assets/img/photo-4.jpg" alt="舞台上のオーケストラ" loading="lazy"></figure><figure><img src="assets/img/photo-5.jpg" alt="終演後の舞台" loading="lazy"></figure>
-  </div>
-  <p class="yt"><a class="btn" href="https://www.youtube.com/@Yoshiaki_Ito">YouTube公式チャンネルで演奏を観る</a></p>
+  <div class="gallery" tabindex="0" aria-label="写真"><figure><button type="button" class="zoom"><img src="assets/img/photo-6.jpg" alt="指揮する伊藤慶亮と客席" loading="lazy"></button></figure><figure><button type="button" class="zoom"><img src="assets/img/photo-3.jpg" alt="指揮棒を持つポートレート" loading="lazy"></button></figure><figure><button type="button" class="zoom"><img src="assets/img/photo-8.jpg" alt="満席のホールとオーケストラ" loading="lazy"></button></figure><figure><button type="button" class="zoom"><img src="assets/img/photo-9.jpg" alt="リハーサルで指揮する伊藤慶亮" loading="lazy"></button></figure><figure><button type="button" class="zoom"><img src="assets/img/photo-1.jpg" alt="白い背景のポートレート" loading="lazy"></button></figure><figure><button type="button" class="zoom"><img src="assets/img/photo-4.jpg" alt="舞台上のオーケストラ" loading="lazy"></button></figure><figure><button type="button" class="zoom"><img src="assets/img/photo-5.jpg" alt="終演後の舞台" loading="lazy"></button></figure></div>
+</section>
+<dialog class="lightbox" aria-label="写真"><button type="button" class="x" aria-label="閉じる">×</button><img alt=""></dialog>
+
+<section id="recordings" class="sec two">
+  <h2>録音</h2>
+  <ul class="rec"><li><strong lang="en">CELESTIAL</strong><span>東京ファンファーレオーケストラ Live CD Vol.2</span><small>2026</small></li><li><strong lang="en">Timeless JOURNEY</strong><span>東京ファンファーレオーケストラ Live CD Vol.1</span></li><li><strong lang="en">Master of Suspense</strong><span>シンフォニックウィンズ東京、レックス・リチャードソン（トランペット）</span><small>2026</small></li></ul>
 </section>
 
 <section class="sec two">
-  <h2>音楽監督・指揮者を務める楽団</h2>
-  <ul class="ens"><li><a href="https://apacarts.com/symphonic-winds-tokyo"><strong lang="en">Symphonic Winds Tokyo</strong><span>シンフォニックウィンズ東京</span></a></li><li><a href="https://apacarts.com/tokyo-fanfare-orchestra"><strong lang="en">Tokyo Fanfare Orchestra</strong><span>東京ファンファーレオーケストラ</span></a></li><li><a href="https://apacarts.com/the-orchestra-of-tokyo"><strong lang="en">The Orchestra of Tokyo</strong><span>トーキョー ノ オーケストラ</span></a></li></ul>
+  <h2>楽団</h2>
+  <ul class="ens"><li><a href="https://apacarts.com/symphonic-winds-tokyo"><strong lang="en">Symphonic Winds Tokyo</strong><span>シンフォニックウィンズ東京　音楽監督</span></a></li><li><a href="https://apacarts.com/tokyo-fanfare-orchestra"><strong lang="en">Tokyo Fanfare Orchestra</strong><span>東京ファンファーレオーケストラ　音楽監督</span></a></li><li><a href="https://apacarts.com/the-orchestra-of-tokyo"><strong lang="en">The Orchestra of Tokyo</strong><span>トーキョー ノ オーケストラ　指揮者</span></a></li></ul>
 </section>
 
 <section id="contact" class="sec two contact">

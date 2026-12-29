@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yoshiaki Ito, Conductor | Official Website</title>
-<meta name="claude:search" content="指揮者 伊藤慶亮の公式サイト。プロフィール、公演スケジュール、写真ギャラリー、出演依頼の窓口を1ページにまとめた、黒い舞台を思わせる日本語と英語のサイト。">
-<meta name="description" content="Official website of conductor Yoshiaki Ito: biography, concert schedule, photos and video.">
+<meta name="claude:search" content="指揮者 伊藤慶亮の公式サイト。指揮中の写真と言葉で始まり、プロフィール、歩み、公演、映像、写真、録音、出演依頼の窓口を1ページにまとめた、黒い舞台を思わせる日本語と英語のサイト。">
+<meta name="description" content="Official website of conductor Yoshiaki Ito: biography, concerts, video, photos and recordings.">
 <meta property="og:title" content="Yoshiaki Ito, Conductor | Official Website">
 <meta property="og:image" content="https://itoyoshiaki.com/assets/img/profile.jpg">
 <link rel="alternate" hreflang="ja" href="https://itoyoshiaki.com/">
@@ -17,36 +17,42 @@
 <body>
 <a class="skip" href="#profile">Skip to content</a>
 <header class="top">
-  <a class="mark" href="#">Yoshiaki Ito</a>
-  <nav aria-label="Main">
-    <a href="#profile">Biography</a><a href="#schedule">Concerts</a><a href="#media">Photos and video</a><a href="#contact">Contact</a>
-    <a class="lang" href="../index.html" lang="ja">日本語</a>
-  </nav>
+  <a class="mark" href="#top">Yoshiaki Ito</a>
+  <nav class="desk" aria-label="Main"><a href="#profile">Biography</a><a href="#schedule">Concerts</a><a href="#watch">Watch</a><a href="#photos">Photos</a><a href="#recordings">Recordings</a><a href="#contact">Contact</a></nav>
+  <a class="lang" href="../index.html" lang="ja">日本語</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span>Menu</span></button>
 </header>
-<main>
-<section class="hero">
+<div class="menu" id="menu" hidden><nav aria-label="Menu"><a href="#profile">Biography</a><a href="#schedule">Concerts</a><a href="#watch">Watch</a><a href="#photos">Photos</a><a href="#recordings">Recordings</a><a href="#contact">Contact</a><a class="m-lang" href="../index.html" lang="ja">日本語</a></nav></div>
+<div class="progress" aria-hidden="true"><b></b></div>
+
+<main id="top">
+<section class="opening">
+  <img src="../assets/img/photo-7.jpg" alt="Yoshiaki Ito conducting with arms outstretched, the audience behind him" width="1800" height="1200">
+  <p class="line" lang="en">By the way… <br class="sp">who was conducting today?</p>
+  <a class="cue" href="#answer"><span>Scroll</span></a>
+</section>
+
+<section class="hero" id="answer">
   <div class="hero-photo"><img src="../assets/img/profile.jpg" alt="Yoshiaki Ito holding a baton" width="1200" height="1800"></div>
   <div class="hero-text">
     <p class="role">Conductor</p>
-    <h1><span class="en">Yoshiaki Ito</span><span class="jp" lang="ja">伊藤慶亮</span></h1>
-    <p class="tag">Music Director, Symphonic Winds Tokyo and Tokyo Fanfare Orchestra</p>
+    <h1><span class="n1"><i>Yoshiaki</i> <i>Ito</i></span><span class="n2" lang="ja">伊藤慶亮</span></h1>
+    <a class="next-card" href="#schedule" hidden data-next="Next concert" data-latest="Latest concert"><span class="k"></span><span class="when"></span><strong></strong><span class="where"></span></a>
   </div>
 </section>
 
-<section class="epigraph">
-  <img src="../assets/img/photo-7.jpg" alt="Yoshiaki Ito conducting with arms outstretched" width="1800" height="1200">
-  <p class="line" lang="en">By the way… who was conducting today?</p>
+<section class="timeline" aria-labelledby="h-tl">
+  <h2 id="h-tl">Milestones</h2>
+  <ol><li><b>2012</b><span>Music Director and Conductor, Symphonic Winds Tokyo</span></li><li><b>2014</b><span>Music Director and Conductor, Tokyo Fanfare Orchestra</span></li><li><b>2022</b><span>Conductor, The Orchestra of Tokyo</span></li><li><b>2023</b><span>Second Prize, 2nd Frederick Fennell International Conducting Competition, Italy</span></li><li><b>2026</b><span>Japan tour of Tokyo DisneySea® 25th Anniversary “Sparkling Jubilee” in Concert</span></li></ol>
 </section>
 
-<section id="profile" class="sec two">
-  <h2>Biography</h2>
-  <div class="prose">
-    <p>As the last protégé of the legendary maestro Kazuyoshi Akiyama, Yoshiaki Ito received profound musical guidance and has since captivated audiences with his dynamic yet meticulously crafted interpretations. He has served as Music Director and Conductor of Symphonic Winds Tokyo since 2012 and the Tokyo Fanfare Orchestra since 2014. In 2022, he also joined The Orchestra of Tokyo, a rising ensemble of leading young professionals, as its conductor.</p>
-<p>In 2023, Ito won Second Prize at the 2nd Frederick Fennell International Conducting Competition in Italy, further expanding his presence on the international stage. In 2026 he conducted the Japan tour of Tokyo DisneySea® 25th Anniversary “Sparkling Jubilee” in Concert, working across classical music, wind band and entertainment.</p>
-<p>He has appeared with major ensembles including the Chubu Philharmonic Orchestra, Osaka Shion Wind Orchestra, Tokyo Wind Symphony Orchestra, Brass Exceed Tokyo, and the United States Seventh Fleet Band, and has collaborated with numerous distinguished soloists from Japan and abroad.</p>
-<p>As an educator, Ito is dedicated to nurturing the next generation of musicians, working extensively with student and community ensembles while contributing to the development of musical culture.</p>
-<p>He graduated from Senzoku Gakuen College of Music and later earned an MBA from the Keio University Graduate School of Business Administration. With his unique expertise in both music and management, Ito is recognized as a conductor with broad vision and artistic insight.</p>
-    <dl class="facts"><dt>2023</dt><dd>Second Prize, 2nd Frederick Fennell International Conducting Competition, Italy</dd><dt>2014–</dt><dd>Music Director and Conductor, Tokyo Fanfare Orchestra</dd><dt>2012–</dt><dd>Music Director and Conductor, Symphonic Winds Tokyo</dd></dl>
+<section id="profile" class="sec bio">
+  <figure><img src="../assets/img/photo-2.jpg" alt="Yoshiaki Ito in tailcoat" loading="lazy" width="1200" height="1800"></figure>
+  <div>
+    <h2>Biography</h2>
+    <p class="lead">As the last protégé of the legendary maestro Kazuyoshi Akiyama, Yoshiaki Ito received profound musical guidance and has since captivated audiences with his dynamic yet meticulously crafted interpretations.</p>
+    <p>He has served as Music Director and Conductor of Symphonic Winds Tokyo since 2012 and the Tokyo Fanfare Orchestra since 2014. In 2022, he also joined The Orchestra of Tokyo, a rising ensemble of leading young professionals, as its conductor.</p>
+    <details><summary>Read the full biography</summary><p>In 2023, Ito won Second Prize at the 2nd Frederick Fennell International Conducting Competition in Italy, further expanding his presence on the international stage. In 2026 he conducted the Japan tour of Tokyo DisneySea® 25th Anniversary “Sparkling Jubilee” in Concert, working across classical music, wind band and entertainment.</p><p>He has appeared with major ensembles including the Chubu Philharmonic Orchestra, Osaka Shion Wind Orchestra, Tokyo Wind Symphony Orchestra, Brass Exceed Tokyo, and the United States Seventh Fleet Band, and has collaborated with numerous distinguished soloists from Japan and abroad.</p><p>As an educator, Ito is dedicated to nurturing the next generation of musicians, working extensively with student and community ensembles while contributing to the development of musical culture.</p><p>He graduated from Senzoku Gakuen College of Music and later earned an MBA from the Keio University Graduate School of Business Administration. With his unique expertise in both music and management, Ito is recognized as a conductor with broad vision and artistic insight.</p></details>
   </div>
 </section>
 
@@ -55,22 +61,30 @@
   <div>
     <p class="next">Concerts for 2027 will be announced here.</p>
     <h3 class="year">2026</h3>
-    <ol class="sched"><li><span class="d">12.27<small> Sun</small></span><div><strong>Tokyo Fanfare Orchestra, 14th Subscription Concert</strong><span>Sakura Hall, Shibuya Cultural Center Owada 14:00</span></div></li><li><span class="d">11.23<small> Mon</small></span><div><strong>Symphonic Winds Tokyo, 14th Subscription Concert, with Rex Richardson</strong><span>Sakura Hall, Shibuya Cultural Center Owada 14:00</span><span>Soloist: Rex Richardson, trumpet</span></div></li><li><span class="d">9.13<small> Sun</small></span><div><strong>Osaka Shimin Orchestra, 102nd Subscription Concert</strong><span>14:00</span></div></li><li><span class="d">6-8<small></small></span><div><strong>Tokyo DisneySea® 25th Anniversary “Sparkling Jubilee” in Concert</strong><span>Japan tour</span></div></li><li><span class="d">5.31<small> Sun</small></span><div><strong>VSOP Shibuya Wind Orchestra, 13th Concert</strong><span>Sakura Hall, Shibuya Cultural Center Owada 14:00</span></div></li><li><span class="d">5.13<small> Wed</small></span><div><strong>Symphonic Winds Tokyo, 13th Subscription Concert “The Tuba Mafias”</strong><span>Sakura Hall, Shibuya Cultural Center Owada 19:00</span><span>Soloists: Fabien Wallerand, Sérgio Carolino, Thomas Leleu, Shimpei Tsugita</span></div></li><li><span class="d">2.15<small> Sun</small></span><div><strong>Chiba Symphonic Band, 37th Subscription Concert</strong><span>Chiba Civic Hall 14:00</span></div></li></ol>
+    <ol class="sched"><li data-date="2026-12-27"><span class="d">12.27<small> Sun</small></span><div><strong>Tokyo Fanfare Orchestra, 14th Subscription Concert</strong><span>Sakura Hall, Shibuya Cultural Center Owada 14:00</span></div></li><li data-date="2026-11-23"><span class="d">11.23<small> Mon</small></span><div><strong>Symphonic Winds Tokyo, 14th Subscription Concert, with Rex Richardson</strong><span>Sakura Hall, Shibuya Cultural Center Owada 14:00</span><span>Soloist: Rex Richardson, trumpet</span></div></li><li data-date="2026-09-13"><span class="d">9.13<small> Sun</small></span><div><strong>Osaka Shimin Orchestra, 102nd Subscription Concert</strong><span>14:00</span></div></li><li data-date="2026-08-31"><span class="d">6-8<small></small></span><div><strong>Tokyo DisneySea® 25th Anniversary “Sparkling Jubilee” in Concert</strong><span>Japan tour</span></div></li><li data-date="2026-05-31"><span class="d">5.31<small> Sun</small></span><div><strong>VSOP Shibuya Wind Orchestra, 13th Concert</strong><span>Sakura Hall, Shibuya Cultural Center Owada 14:00</span></div></li><li data-date="2026-05-13"><span class="d">5.13<small> Wed</small></span><div><strong>Symphonic Winds Tokyo, 13th Subscription Concert “The Tuba Mafias”</strong><span>Sakura Hall, Shibuya Cultural Center Owada 19:00</span><span>Soloists: Fabien Wallerand, Sérgio Carolino, Thomas Leleu, Shimpei Tsugita</span></div></li><li data-date="2026-02-15"><span class="d">2.15<small> Sun</small></span><div><strong>Chiba Symphonic Band, 37th Subscription Concert</strong><span>Chiba Civic Hall 14:00</span></div></li></ol>
   </div>
 </section>
 
-<section id="media" class="sec">
-  <div class="media-head"><h2>Photos and video</h2>
+<section id="watch" class="sec">
+  <div class="head"><h2>Watch</h2><a class="txt" href="https://www.youtube.com/@Yoshiaki_Ito">Official YouTube channel</a></div>
+  <div class="videos"><figure><button type="button" class="yt" data-id="sM2ETE_WM40" aria-label="Play: Holst: The Planets (Mars, Venus, Mercury, Jupiter)"><img src="https://i.ytimg.com/vi/sM2ETE_WM40/hqdefault.jpg" alt="" loading="lazy"><span class="pl"></span></button><figcaption><strong>Holst: The Planets (Mars, Venus, Mercury, Jupiter)</strong><span>Tokyo Fanfare Orchestra</span></figcaption></figure><figure><button type="button" class="yt" data-id="T6rf8aeBzek" aria-label="Play: Jan Van der Roost: From Ancient Times, fanfare orchestra version"><img src="https://i.ytimg.com/vi/T6rf8aeBzek/hqdefault.jpg" alt="" loading="lazy"><span class="pl"></span></button><figcaption><strong>Jan Van der Roost: From Ancient Times, fanfare orchestra version</strong><span>Tokyo Fanfare Orchestra</span></figcaption></figure><figure><button type="button" class="yt" data-id="N_PcVxfW1XI" aria-label="Play: Deep Purple Medley, arr. Toshihiko Sahashi"><img src="https://i.ytimg.com/vi/N_PcVxfW1XI/hqdefault.jpg" alt="" loading="lazy"><span class="pl"></span></button><figcaption><strong>Deep Purple Medley, arr. Toshihiko Sahashi</strong><span>Tokyo Wind Symphony Orchestra</span></figcaption></figure></div>
+</section>
+
+<section id="photos" class="sec">
+  <div class="head"><h2>Photos</h2>
     <div class="ctl"><button type="button" data-dir="-1" aria-label="Previous photo">←</button><button type="button" data-dir="1" aria-label="Next photo">→</button></div></div>
-  <div class="gallery" tabindex="0" aria-label="Photos and video">
-    <figure><img src="../assets/img/photo-6.jpg" alt="Yoshiaki Ito conducting, audience behind" loading="lazy"></figure><figure><img src="../assets/img/photo-2.jpg" alt="Portrait in tailcoat" loading="lazy"></figure><figure><img src="../assets/img/photo-3.jpg" alt="Portrait with baton" loading="lazy"></figure><figure><img src="../assets/img/photo-8.jpg" alt="Orchestra in a full concert hall" loading="lazy"></figure><figure><img src="../assets/img/photo-9.jpg" alt="Conducting in rehearsal" loading="lazy"></figure><figure><img src="../assets/img/photo-1.jpg" alt="Portrait against a white wall" loading="lazy"></figure><figure><img src="../assets/img/photo-4.jpg" alt="Orchestra on stage" loading="lazy"></figure><figure><img src="../assets/img/photo-5.jpg" alt="On stage after a concert" loading="lazy"></figure>
-  </div>
-  <p class="yt"><a class="btn" href="https://www.youtube.com/@Yoshiaki_Ito">Watch performances on YouTube</a></p>
+  <div class="gallery" tabindex="0" aria-label="Photos"><figure><button type="button" class="zoom"><img src="../assets/img/photo-6.jpg" alt="Yoshiaki Ito conducting, audience behind" loading="lazy"></button></figure><figure><button type="button" class="zoom"><img src="../assets/img/photo-3.jpg" alt="Portrait with baton" loading="lazy"></button></figure><figure><button type="button" class="zoom"><img src="../assets/img/photo-8.jpg" alt="Orchestra in a full concert hall" loading="lazy"></button></figure><figure><button type="button" class="zoom"><img src="../assets/img/photo-9.jpg" alt="Conducting in rehearsal" loading="lazy"></button></figure><figure><button type="button" class="zoom"><img src="../assets/img/photo-1.jpg" alt="Portrait against a white wall" loading="lazy"></button></figure><figure><button type="button" class="zoom"><img src="../assets/img/photo-4.jpg" alt="Orchestra on stage" loading="lazy"></button></figure><figure><button type="button" class="zoom"><img src="../assets/img/photo-5.jpg" alt="On stage after a concert" loading="lazy"></button></figure></div>
+</section>
+<dialog class="lightbox" aria-label="Photos"><button type="button" class="x" aria-label="Close">×</button><img alt=""></dialog>
+
+<section id="recordings" class="sec two">
+  <h2>Recordings</h2>
+  <ul class="rec"><li><strong lang="en">CELESTIAL</strong><span>Tokyo Fanfare Orchestra, Live CD Vol. 2</span><small>2026</small></li><li><strong lang="en">Timeless JOURNEY</strong><span>Tokyo Fanfare Orchestra, Live CD Vol. 1</span></li><li><strong lang="en">Master of Suspense</strong><span>Symphonic Winds Tokyo with Rex Richardson, trumpet</span><small>2026</small></li></ul>
 </section>
 
 <section class="sec two">
   <h2>Ensembles</h2>
-  <ul class="ens"><li><a href="https://apacarts.com/symphonic-winds-tokyo"><strong lang="en">Symphonic Winds Tokyo</strong></a></li><li><a href="https://apacarts.com/tokyo-fanfare-orchestra"><strong lang="en">Tokyo Fanfare Orchestra</strong></a></li><li><a href="https://apacarts.com/the-orchestra-of-tokyo"><strong lang="en">The Orchestra of Tokyo</strong></a></li></ul>
+  <ul class="ens"><li><a href="https://apacarts.com/symphonic-winds-tokyo"><strong lang="en">Symphonic Winds Tokyo</strong><span>Music Director</span></a></li><li><a href="https://apacarts.com/tokyo-fanfare-orchestra"><strong lang="en">Tokyo Fanfare Orchestra</strong><span>Music Director</span></a></li><li><a href="https://apacarts.com/the-orchestra-of-tokyo"><strong lang="en">The Orchestra of Tokyo</strong><span>Conductor</span></a></li></ul>
 </section>
 
 <section id="contact" class="sec two contact">
