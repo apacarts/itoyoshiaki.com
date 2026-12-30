@@ -56,3 +56,10 @@ const lb = $('.lightbox'), lbImg = $('img', lb);
 $$('.zoom').forEach(b => b.addEventListener('click', () => { const im = $('img', b); lbImg.src = im.src; lbImg.alt = im.alt; lb.showModal(); }));
 $('.x', lb).addEventListener('click', () => lb.close());
 lb.addEventListener('click', e => { if (e.target === lb || e.target === lbImg) lb.close(); });
+
+// 冒頭の映像：動きを減らす設定のときは止めておく。画面から外れたら一時停止
+const ov = $('.opening video');
+if (ov) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { ov.removeAttribute('autoplay'); ov.pause(); }
+  else new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? ov.play().catch(() => {}) : ov.pause()), { threshold: 0.1 }).observe(ov);
+}
